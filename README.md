@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **This repository is archived. HistoGym 2.0 has replaced it.**
+>
+> - New code: https://github.com/zhibo-liu/histogym (`pip install histogym`)
+> - New paper: [HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget](https://arxiv.org/abs/2612.18471) (arXiv:2612.18471)
+>
+> This repository holds the code of the 2024 preprint (arXiv:2408.08847). The experimental results in Tables 1-2 of that preprint could not be reproduced because of a tile-geometry error and should no longer be used. The code here is kept unchanged for the record and is no longer maintained.
+
 <h1 align="center">
   <a>
     <img src="./img/main.gif" width="255" />
@@ -5,6 +13,7 @@
   <b>HistoGym: A  Reinforcement Learning Environment 🤖</b><br>
   <b>for Histopathological Image Analysis 🔬</b><br>
 </h1>
+
 
 
 <p align="center">
